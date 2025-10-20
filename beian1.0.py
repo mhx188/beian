@@ -1,3 +1,5 @@
+
+#! /home/user/PycharmProjects/beian/.venv/bin/python3.14
 '''
 # *_* doding : UTF-8 *_*
 The Developer     :    Haixiang Ma
@@ -10,7 +12,7 @@ import os
 import docx
 import pandas as pd
 from docx.shared import Pt
-from docx.shared import Inches
+from docx.shared import Inches14
 from docx.enum.text import WD_PARAGRAPH_ALIGNMENT
 from docx.oxml.ns import qn
 import time
@@ -162,6 +164,7 @@ for i in range(int(a), int(b) + 1):
     p1.runs[0].font.underline = True
     p1.paragraph_format.alignment = WD_PARAGRAPH_ALIGNMENT.CENTER
     p2 = doc2.add_paragraph('临沂市生态环境局沂南县分局\t\t\t\t\t\t\t\t 年  月  日')
+    p2.runs[0].font.name = u'宋体'
     p2.runs[0].font.name = u'宋体'
     p2.runs[0].element.rPr.rFonts.set(qn('w:eastAsia'), u'宋体')
     p2.runs[0].font.size = Pt(10.5)
